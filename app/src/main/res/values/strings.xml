@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">MoodTracker</string>
+    <string name="how_are_you_feeling">How are you feeling today?</string>
+    <string name="mood_hint">e.g. Happy, Tired, Excited</string>
+    <string name="update_mood">Update Mood</string>
+    <string name="error_empty_mood">Please enter a mood!</string>
+    <string name="mood_result">Today is a %1$s day!</string>
 </resources>
